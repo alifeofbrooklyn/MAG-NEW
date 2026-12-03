@@ -253,7 +253,9 @@ pages.push({ file: "contact-us.html", key: "contact", title: "Contact Us", root:
       </div>
     </section>
 
-    <section class="map" aria-label="Map">${slot("Map, 1920 × 480")}</section>`});
+    <section class="map" aria-label="Map">
+      <iframe src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m2!2m1!1s55+Soi+Charansanitwong+89/2,+Charansanitwong+Road,+Bang+O,+Bang+Phlat,+Bangkok+10700,+Thailand" title="Map: 55 Soi Charansanitwong 89/2, Bang Phlat, Bangkok" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </section>`});
 
 // Project details per category, from the old site (D:\MAG src/data/projects.ts).
 // status: left empty where the source does not say; the placeholder shows until it is filled.
