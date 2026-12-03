@@ -8,20 +8,20 @@
 :root {
   --font: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
 
-  --paper: #f6fafd;
-  --band: #dcebf7;          /* header bar (the reference's yellow band) */
-  --band-deep: #c4dcef;     /* category strip */
-  --ink: #163049;           /* body text (the reference's brown) */
-  --ink-soft: #4d6780;
-  --accent: #2c6aa3;
-  --line: #bcd4e8;
-  --slot: #cddff0;
-  --slot-ink: #3f5a74;
-  --foot: #163049;
-  --foot-ink: #e6f0f8;
-  --foot-soft: #a9c2d8;
-  --foot-accent: #9ccdf2;
-  --focus: #1f5d96;
+  --paper: #f5f9fd;
+  --band: #dde9f6;          /* header bar (the reference's yellow band) */
+  --band-deep: #c2d8f0;     /* category strip */
+  --ink: #0d2c4d;           /* body text (the reference's brown) */
+  --ink-soft: #46627f;
+  --accent: #005eb8;       /* PMS 300 C (#005EB8 / RGB 0 93 185) */
+  --line: #b5cfec;
+  --slot: #cfe0f3;
+  --slot-ink: #3a5776;
+  --foot: #005eb8;         /* PMS 300 C: footer, menu bar, team panel */
+  --foot-ink: #f6fafd;
+  --foot-soft: #d9e8f7;
+  --foot-accent: #cde6ff;
+  --focus: #00498f;
   --on-image: #f6fafd;
   --ok: #1d6644;
   --err: #a33a2c;

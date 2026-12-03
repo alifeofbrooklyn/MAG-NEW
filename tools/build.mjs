@@ -116,18 +116,18 @@ const pages = [];
 
 pages.push({ file: "index.html", key: "home", title: "Home", root: "",
   desc: "MAG Consultant, project management consultancy in Bangkok.",
-  body: `${banner("Headline goes here", "Hero photo, 1920 × 640", "home", P("", "hero-kene"))}
+  body: `${banner("Manage to Achieve Goal", "Hero photo, 1920 × 640", "home", P("", "hero-kene"))}
 
     <section class="tiles" aria-label="Introduction">
       <div class="tile">
         <h2>MAG Consultant</h2>
-        ${ph("Short introduction: who the company is, what it manages and where. Two to three sentences.")}
+        <p>MAG Consultant is a project management consultancy in Thailand, specialising in all kinds of commercial developments and renovation projects. With more than 20 years of personal experience, our team has worked on more than 100 projects.</p>
       </div>
       <div class="tile tile--img">${slot("Project photo, 800 × 600", PJ("", "mag-ratchawong", "The Ratchawong Hotel"))}</div>
       <div class="tile tile--img">${slot("Project photo, 800 × 600", PJ("", "mag-baan100", "Baan 100, Royal Bangkok Sports Club"))}</div>
       <div class="tile">
-        <h2>Second statement</h2>
-        ${ph("How the company works with clients. Two to three sentences.")}
+        <h2>From concept to close-out</h2>
+        <p>We support our clients from the initial concept and planning stage through construction and coordination to final project close-out, keeping every decision aligned with the client’s objectives.</p>
       </div>
       <div class="tile tile--img">${slot("Project photo, 800 × 600", PJ("", "mag-harn", "Harn Office Building"))}</div>
       <div class="tile tile--img">${slot("Project photo, 800 × 600", PJ("", "mag-avani", "Avani Samui"))}</div>
@@ -140,20 +140,20 @@ pages.push({ file: "who-we-are.html", key: "who", title: "Who We Are", root: "",
     <section class="tiles" aria-label="About the company">
       <div class="tile tile--tall">
         <h2>Company overview</h2>
-        ${ph("Company background: founding, size, sectors and region. One short paragraph.")}
-        <h3>Subheading one</h3>
-        ${ph("One or two sentences.")}
-        <h3>Subheading two</h3>
-        ${ph("One or two sentences.")}
+        <p>MAG Consultant (MAG) is a project management company in Thailand and a specialist in commercial developments and renovation: offices, condominiums, hotels, hospitals, retail, education, recreation and leisure, factories and warehouses. Our team brings more than 20 years of personal experience across more than 100 projects.</p>
+        <h3>Our mission</h3>
+        <p>Manage to Achieve Goal. Our responsibility is to manage and develop the right method to achieve the project goal: completion on time, within budget and to the specified quality.</p>
+        <h3>Our people</h3>
+        <p>Professionals in project management (PM), construction management (CM) and quantity surveying (QS), making sure every client requirement and objective is delivered.</p>
       </div>
       <div class="tile tile--img tile--wide">${slot("Wide photo, 1200 × 600", P("", "mission"))}</div>
       <div class="tile">
-        <h3>Subheading three</h3>
-        ${ph("One or two sentences.")}
+        <h3>Quality policy</h3>
+        <p>We aim to give quality, professional service to international standards, keep developing our people to meet client needs, and improve continuously for the highest client satisfaction.</p>
       </div>
       <div class="tile">
-        <h3>Subheading four</h3>
-        ${ph("One or two sentences.")}
+        <h3>Range of projects</h3>
+        <p>Hotels, resorts, residential, condominiums, mixed-use buildings, educational buildings, factories and warehouses, hospitals, museums, railways, piers and embassies.</p>
       </div>
     </section>`});
 
@@ -164,20 +164,20 @@ pages.push({ file: "what-we-do.html", key: "what", title: "What We Do", root: ""
     <section class="tiles" aria-label="Services">
       <div class="tile tile--img">${slot("Photo, 800 × 600", P("", "about", "Dynamic load test at Harn Office Building"))}</div>
       <div class="tile tile--img">${slot("Photo, 800 × 600", P("", "dplus-office", "D Plus office"))}</div>
-      <div class="tile tile--quote"><p>Key statement goes here</p></div>
+      <div class="tile tile--quote"><p>On time, within budget, to the specified quality</p></div>
       <div class="tile">
-        ${ph("Overview of the services, one short paragraph.")}
-        <h2 class="sub">Service one</h2>
-        ${ph("What this service covers.")}
-        <h2 class="sub">Service two</h2>
-        ${ph("What this service covers.")}
+        <p>A Thailand-based consultancy in project management, construction management and quantity surveying, with you from the initial concept to final close-out and beyond.</p>
+        <h2 class="sub">Project Management</h2>
+        <p>Planning and coordination through the whole development: project objectives and planning, design and stakeholder coordination, programme and progress review, and close-out.</p>
+        <h2 class="sub">Construction Management</h2>
+        <p>Construction delivery and site coordination: progress review against the programme, quality review against the specifications, and completion and handover.</p>
       </div>
       <div class="tile tile--img">${slot("Photo, 800 × 600", P("", "dplus-factory", "D Plus factory"))}</div>
       <div class="tile">
-        <h2 class="sub">Service three</h2>
-        ${ph("What this service covers.")}
-        <h2 class="sub">Service four</h2>
-        ${ph("What this service covers.")}
+        <h2 class="sub">Quantity Surveying</h2>
+        <p>Cost planning, measurement and commercial control: budgets, quantity measurement and cost review, tender support, variations and the final account.</p>
+        <h2 class="sub">Design and Build</h2>
+        <p>Design and build contracting and construction supervision for all types of building.</p>
       </div>
     </section>`});
 
@@ -232,7 +232,8 @@ pages.push({ file: "contact-us.html", key: "contact", title: "Contact Us", root:
           55 Soi Charansanitwong 89/2, Charansanitwong Road,<br>
           Bang O, Bang Phlat, Bangkok 10700, Thailand<br><br>
           Tel. <a href="tel:+66655287891">+66 65 528 7891</a><br>
-          E-mail : <a href="mailto:pmagconsultant@gmail.com">pmagconsultant@gmail.com</a>
+          E-mail : <a href="mailto:pmagconsultant@gmail.com">pmagconsultant@gmail.com</a><br>
+          Office hours: Monday to Friday, 09:00 to 17:30
         </address>
         <!-- Sends through api/contact.js (Vercel function; locally: node tools/dev-server.mjs). -->
         <form class="form" id="contact-form" action="/api/contact" method="post">
