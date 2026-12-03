@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | MAG Consultant</title>
+  <meta name="description" content="Contact MAG Consultant.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js", "is-loading")</script>
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true">
+    <div class="ld-ios">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap wrap--edge">
+      <a class="brand" href="index.html"><img src="assets/img/logo-navy.png" alt="" width="77" height="44"><span>Mag Consultant</span></a>
+      <nav class="nav-main" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="who-we-are.html">Who We Are</a></li>
+          <li><a href="what-we-do.html">What We Do</a></li>
+          <li><a href="the-management-team.html">The Management Team</a></li>
+          <li><a href="experience/hotels.html">Experience</a></li>
+          <li><a href="contact-us.html" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+        <nav aria-label="Main (mobile)">
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="who-we-are.html">Who We Are</a></li>
+          <li><a href="what-we-do.html">What We Do</a></li>
+          <li><a href="the-management-team.html">The Management Team</a></li>
+          <li><a href="experience/hotels.html">Experience</a></li>
+          <li><a href="contact-us.html" aria-current="page">Contact Us</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="banner">
+      <div class="slot"><img src="assets/img/photos/hero-driveway-4k.webp" alt="" fetchpriority="high" decoding="async"></div>
+      <div class="wrap wrap--edge"><h1>Contact Us</h1></div>
+    </section>
+
+    <section class="contact-tiles" aria-label="Contact details">
+      <div class="ct-tall"><div class="slot"><img src="assets/img/photos/baan100-02.webp" alt="Baan 100, Royal Bangkok Sports Club" loading="lazy" decoding="async"></div></div>
+      <div class="ct-a"><div class="slot"><img src="assets/img/photos/oblique-02.webp" alt="Oblique Residence" loading="lazy" decoding="async"></div></div>
+      <div class="ct-b"><div class="slot"><img src="assets/img/photos/oblique-03.webp" alt="Oblique Residence" loading="lazy" decoding="async"></div></div>
+      <div class="ct-info">
+        <h2 class="section-head">MAG Consultant</h2>
+        <address>
+          55 Soi Charansanitwong 89/2, Charansanitwong Road,<br>
+          Bang O, Bang Phlat, Bangkok 10700, Thailand<br><br>
+          Tel. <a href="tel:+66655287891">+66 65 528 7891</a><br>
+          E-mail : <a href="mailto:pmagconsultant@gmail.com">pmagconsultant@gmail.com</a>
+        </address>
+        <!-- Sends through api/contact.js (Vercel function; locally: node tools/dev-server.mjs). -->
+        <form class="form" id="contact-form" action="/api/contact" method="post">
+          <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="row">
+            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="company">Company</label><input id="company" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <script src="assets/js/contact.js" defer></script>
+      </div>
+    </section>
+
+    <section class="map" aria-label="Map"><div class="slot"><span>Map, 1920 × 480</span></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="foot-name">Mag Consultant Co., Ltd</p>
+      <address>
+        55 Soi Charansanitwong 89/2, Charansanitwong Road, Bang O, Bang Phlat, Bangkok 10700, Thailand<br>
+        Tel. <a href="tel:+66655287891">+66 65 528 7891</a><br>
+        E-mail : <a href="mailto:pmagconsultant@gmail.com">pmagconsultant@gmail.com</a>
+      </address>
+      <p class="copy">&copy; copyright 2026 MAG Consultant</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var done = function () { document.documentElement.classList.remove("is-loading"); };
+      window.addEventListener("load", done);
+      setTimeout(done, 4000); /* never hold the page longer than 4s */
+    })();
+  </script>
+</body>
+</html>

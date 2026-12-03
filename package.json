@@ -1,0 +1,13 @@
+{
+  "name": "mag-consultant-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "build:pages": "node tools/build.mjs"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.3"
+  }
+}

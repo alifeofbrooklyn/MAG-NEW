@@ -1,0 +1,7 @@
+# Files not uploaded to Vercel
+.env
+.env.local
+.env*.local
+node_modules
+tools
+.claude

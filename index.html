@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | MAG Consultant</title>
+  <meta name="description" content="MAG Consultant, project management consultancy in Bangkok.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js", "is-loading")</script>
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true">
+    <div class="ld-ios">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap wrap--edge">
+      <a class="brand" href="index.html"><img src="assets/img/logo-navy.png" alt="" width="77" height="44"><span>Mag Consultant</span></a>
+      <nav class="nav-main" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="who-we-are.html">Who We Are</a></li>
+          <li><a href="what-we-do.html">What We Do</a></li>
+          <li><a href="the-management-team.html">The Management Team</a></li>
+          <li><a href="experience/hotels.html">Experience</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+        <nav aria-label="Main (mobile)">
+          <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="who-we-are.html">Who We Are</a></li>
+          <li><a href="what-we-do.html">What We Do</a></li>
+          <li><a href="the-management-team.html">The Management Team</a></li>
+          <li><a href="experience/hotels.html">Experience</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="banner banner--home">
+      <div class="slot"><img src="assets/img/photos/hero-kene.webp" alt="" fetchpriority="high" decoding="async"></div>
+      <div class="wrap wrap--edge"><h1>Headline goes here</h1></div>
+    </section>
+
+    <section class="tiles" aria-label="Introduction">
+      <div class="tile">
+        <h2>MAG Consultant</h2>
+        <p class="placeholder">Short introduction: who the company is, what it manages and where. Two to three sentences.</p>
+      </div>
+      <div class="tile tile--img"><div class="slot"><img src="assets/img/projects/mag-ratchawong.webp" alt="The Ratchawong Hotel" loading="lazy" decoding="async"></div></div>
+      <div class="tile tile--img"><div class="slot"><img src="assets/img/projects/mag-baan100.webp" alt="Baan 100, Royal Bangkok Sports Club" loading="lazy" decoding="async"></div></div>
+      <div class="tile">
+        <h2>Second statement</h2>
+        <p class="placeholder">How the company works with clients. Two to three sentences.</p>
+      </div>
+      <div class="tile tile--img"><div class="slot"><img src="assets/img/projects/mag-harn.webp" alt="Harn Office Building" loading="lazy" decoding="async"></div></div>
+      <div class="tile tile--img"><div class="slot"><img src="assets/img/projects/mag-avani.webp" alt="Avani Samui" loading="lazy" decoding="async"></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="foot-name">Mag Consultant Co., Ltd</p>
+      <address>
+        55 Soi Charansanitwong 89/2, Charansanitwong Road, Bang O, Bang Phlat, Bangkok 10700, Thailand<br>
+        Tel. <a href="tel:+66655287891">+66 65 528 7891</a><br>
+        E-mail : <a href="mailto:pmagconsultant@gmail.com">pmagconsultant@gmail.com</a>
+      </address>
+      <p class="copy">&copy; copyright 2026 MAG Consultant</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var done = function () { document.documentElement.classList.remove("is-loading"); };
+      window.addEventListener("load", done);
+      setTimeout(done, 4000); /* never hold the page longer than 4s */
+    })();
+  </script>
+</body>
+</html>
