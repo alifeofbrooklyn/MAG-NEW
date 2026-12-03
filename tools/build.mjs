@@ -186,7 +186,7 @@ pages.push({ file: "what-we-do.html", key: "what", title: "What We Do", root: ""
 // details show under each portrait instead.
 // To fill in a person: replace the slot with <img src="..." alt="Name">, and the
 // name, position and bio paragraphs. Copy a <li class="member"> block to add someone.
-const people = Array.from({ length: 8 }, (_, i) => `          <li class="member">
+const people = Array.from({ length: 3 }, (_, i) => `          <li class="member">
             <button class="member-photo" type="button" aria-label="Name Surname, Position" aria-expanded="false" aria-controls="team-detail">
               ${slot("Portrait, 1200 × 900")}
             </button>

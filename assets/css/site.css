@@ -223,7 +223,7 @@ main { flex: 1 0 auto; } /* short pages: footer still reaches the bottom of the 
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .team-title {
-  grid-column: span 2;
+  grid-column: span 1;          /* title + 3 portraits fill one row of 4 */
   display: grid; align-items: end;
   padding: clamp(20px, 3vw, 40px) var(--edge);
   background: var(--band);
@@ -283,6 +283,7 @@ main { flex: 1 0 auto; } /* short pages: footer still reaches the bottom of the 
 
 @media (max-width: 860px) {
   .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team-title { grid-column: span 2; }
   .team-panel { grid-template-columns: minmax(0, 1fr); }
   .team-panel-photo .slot { min-height: 0; aspect-ratio: 4 / 3; }
 }
